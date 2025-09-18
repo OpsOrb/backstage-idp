@@ -14,6 +14,7 @@
     "lint": "backstage-cli package lint"
   },
   "dependencies": {
+    "@backstage-community/plugin-github-pull-requests-board": "^0.9.0",
     "@backstage/app-defaults": "^1.7.0",
     "@backstage/catalog-model": "^1.7.5",
     "@backstage/cli": "^0.34.2",
@@ -43,6 +44,7 @@
     "@backstage/ui": "^0.7.1",
     "@material-ui/core": "^4.12.2",
     "@material-ui/icons": "^4.9.1",
+    "@roadiehq/backstage-plugin-github-pull-requests": "^3.5.0",
     "react": "^18.0.2",
     "react-dom": "^18.0.2",
     "react-router": "^6.3.0",
@@ -55,7 +57,8 @@
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^14.0.0",
     "@testing-library/user-event": "^14.0.0",
-    "@types/react-dom": "*",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
     "cross-env": "^7.0.0"
   },
   "browserslist": {

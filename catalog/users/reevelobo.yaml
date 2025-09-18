@@ -1,0 +1,13 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: reevelobo
+  description: Reeve Lobo - Software Engineer
+spec:
+  profile:
+    displayName: Reeve Lobo
+    email: reeve.lobo@example.com
+    picture: https://example.com/users/reevelobo.jpeg
+  memberOf: [infrastructure]
+
